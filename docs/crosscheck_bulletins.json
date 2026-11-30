@@ -133,7 +133,7 @@
  },
  "new_bulletins_after_2026-10-25": {
   "Bengaluru": {
-   "bulletins": 33,
+   "bulletins": 35,
    "compared (PM prominent, estimate available)": 30,
    "mean_difference_ours_minus_official": -0.2,
    "mean_absolute_difference": 8.3,
@@ -369,11 +369,25 @@
      "estimate": 61.5,
      "stations_in_estimate": 4,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-28",
+     "official": 76,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-29",
+     "official": 95,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Chennai": {
-   "bulletins": 33,
+   "bulletins": 35,
    "compared (PM prominent, estimate available)": 30,
    "mean_difference_ours_minus_official": -0.6,
    "mean_absolute_difference": 6.8,
@@ -609,11 +623,25 @@
      "estimate": 54.4,
      "stations_in_estimate": 5,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-28",
+     "official": 72,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-29",
+     "official": 100,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Delhi": {
-   "bulletins": 33,
+   "bulletins": 35,
    "compared (PM prominent, estimate available)": 29,
    "mean_difference_ours_minus_official": 24.3,
    "mean_absolute_difference": 24.3,
@@ -849,11 +877,25 @@
      "estimate": 243.7,
      "stations_in_estimate": 37,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-28",
+     "official": 293,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-29",
+     "official": 311,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Hyderabad": {
-   "bulletins": 33,
+   "bulletins": 35,
    "compared (PM prominent, estimate available)": 30,
    "mean_difference_ours_minus_official": -0.4,
    "mean_absolute_difference": 3.7,
@@ -1089,11 +1131,25 @@
      "estimate": 60.7,
      "stations_in_estimate": 6,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-28",
+     "official": 76,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-29",
+     "official": 75,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Kolkata": {
-   "bulletins": 33,
+   "bulletins": 35,
    "compared (PM prominent, estimate available)": 29,
    "mean_difference_ours_minus_official": -6.2,
    "mean_absolute_difference": 6.3,
@@ -1329,11 +1385,25 @@
      "estimate": 134.3,
      "stations_in_estimate": 6,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-28",
+     "official": 91,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-29",
+     "official": 72,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Mumbai": {
-   "bulletins": 33,
+   "bulletins": 35,
    "compared (PM prominent, estimate available)": 30,
    "mean_difference_ours_minus_official": -6.6,
    "mean_absolute_difference": 8.0,
@@ -1568,6 +1638,20 @@
      "official": 120,
      "estimate": 108.9,
      "stations_in_estimate": 19,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-28",
+     "official": 128,
+     "estimate": null,
+     "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-29",
+     "official": 110,
+     "estimate": null,
+     "stations_in_estimate": null,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
