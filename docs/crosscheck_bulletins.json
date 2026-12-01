@@ -2,58 +2,58 @@
  "what": "PM-only AQI estimate vs official CPCB bulletin AQI (NOT official AQI)",
  "by_city": {
   "Bengaluru": {
-   "days": 575,
+   "days": 576,
    "correlation": 0.931,
-   "mean_difference_ours_minus_official": -5.9,
+   "mean_difference_ours_minus_official": -5.8,
    "mean_absolute_difference": 9.6,
-   "median_difference": -5.8,
-   "within_20pct": 76.3,
-   "period": "2025-02-20..2026-11-27"
+   "median_difference": -5.7,
+   "within_20pct": 76.4,
+   "period": "2025-02-20..2026-11-30"
   },
   "Chennai": {
-   "days": 580,
+   "days": 581,
    "correlation": 0.792,
    "mean_difference_ours_minus_official": -0.2,
    "mean_absolute_difference": 12.9,
    "median_difference": -3.1,
-   "within_20pct": 77.2,
-   "period": "2025-02-20..2026-11-27"
+   "within_20pct": 77.3,
+   "period": "2025-02-20..2026-11-30"
   },
   "Delhi": {
-   "days": 545,
+   "days": 546,
    "correlation": 0.988,
    "mean_difference_ours_minus_official": 7.0,
    "mean_absolute_difference": 11.1,
    "median_difference": 2.3,
    "within_20pct": 97.4,
-   "period": "2025-02-20..2026-11-27"
+   "period": "2025-02-20..2026-11-30"
   },
   "Hyderabad": {
-   "days": 595,
+   "days": 596,
    "correlation": 0.902,
    "mean_difference_ours_minus_official": 1.7,
    "mean_absolute_difference": 5.4,
    "median_difference": 1.7,
    "within_20pct": 95.0,
-   "period": "2025-02-20..2026-11-27"
+   "period": "2025-02-20..2026-11-30"
   },
   "Kolkata": {
-   "days": 549,
+   "days": 550,
    "correlation": 0.989,
    "mean_difference_ours_minus_official": -3.1,
    "mean_absolute_difference": 5.8,
    "median_difference": -2.9,
-   "within_20pct": 90.2,
-   "period": "2025-02-20..2026-11-27"
+   "within_20pct": 90.0,
+   "period": "2025-02-20..2026-11-30"
   },
   "Mumbai": {
-   "days": 594,
+   "days": 595,
    "correlation": 0.982,
-   "mean_difference_ours_minus_official": -2.5,
+   "mean_difference_ours_minus_official": -2.6,
    "mean_absolute_difference": 5.7,
    "median_difference": -3.3,
    "within_20pct": 93.3,
-   "period": "2025-02-20..2026-11-27"
+   "period": "2025-02-20..2026-11-30"
   }
  },
  "delhi_diwali_2025": {
@@ -133,11 +133,11 @@
  },
  "new_bulletins_after_2026-10-25": {
   "Bengaluru": {
-   "bulletins": 35,
-   "compared (PM prominent, estimate available)": 30,
-   "mean_difference_ours_minus_official": -0.2,
-   "mean_absolute_difference": 8.3,
-   "within_20pct": 86.7,
+   "bulletins": 36,
+   "compared (PM prominent, estimate available)": 31,
+   "mean_difference_ours_minus_official": -0.1,
+   "mean_absolute_difference": 8.2,
+   "within_20pct": 87.1,
    "rows": [
     {
      "bulletin_date": "2026-10-26",
@@ -383,15 +383,22 @@
      "estimate": null,
      "stations_in_estimate": null,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-30",
+     "official": 109,
+     "estimate": 113.5,
+     "stations_in_estimate": 4,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Chennai": {
-   "bulletins": 35,
-   "compared (PM prominent, estimate available)": 30,
-   "mean_difference_ours_minus_official": -0.6,
-   "mean_absolute_difference": 6.8,
-   "within_20pct": 93.3,
+   "bulletins": 36,
+   "compared (PM prominent, estimate available)": 31,
+   "mean_difference_ours_minus_official": -0.9,
+   "mean_absolute_difference": 6.9,
+   "within_20pct": 93.5,
    "rows": [
     {
      "bulletin_date": "2026-10-26",
@@ -637,15 +644,22 @@
      "estimate": null,
      "stations_in_estimate": null,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-30",
+     "official": 105,
+     "estimate": 96.4,
+     "stations_in_estimate": 6,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Delhi": {
-   "bulletins": 35,
-   "compared (PM prominent, estimate available)": 29,
-   "mean_difference_ours_minus_official": 24.3,
-   "mean_absolute_difference": 24.3,
-   "within_20pct": 96.6,
+   "bulletins": 36,
+   "compared (PM prominent, estimate available)": 30,
+   "mean_difference_ours_minus_official": 23.9,
+   "mean_absolute_difference": 23.9,
+   "within_20pct": 96.7,
    "rows": [
     {
      "bulletin_date": "2026-10-26",
@@ -891,13 +905,20 @@
      "estimate": null,
      "stations_in_estimate": null,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-30",
+     "official": 285,
+     "estimate": 298.1,
+     "stations_in_estimate": 36,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Hyderabad": {
-   "bulletins": 35,
-   "compared (PM prominent, estimate available)": 30,
-   "mean_difference_ours_minus_official": -0.4,
+   "bulletins": 36,
+   "compared (PM prominent, estimate available)": 31,
+   "mean_difference_ours_minus_official": -0.2,
    "mean_absolute_difference": 3.7,
    "within_20pct": 100.0,
    "rows": [
@@ -1145,15 +1166,22 @@
      "estimate": null,
      "stations_in_estimate": null,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-30",
+     "official": 80,
+     "estimate": 84.8,
+     "stations_in_estimate": 6,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Kolkata": {
-   "bulletins": 35,
-   "compared (PM prominent, estimate available)": 29,
-   "mean_difference_ours_minus_official": -6.2,
-   "mean_absolute_difference": 6.3,
-   "within_20pct": 93.1,
+   "bulletins": 36,
+   "compared (PM prominent, estimate available)": 30,
+   "mean_difference_ours_minus_official": -6.6,
+   "mean_absolute_difference": 6.7,
+   "within_20pct": 90.0,
    "rows": [
     {
      "bulletin_date": "2026-10-26",
@@ -1399,14 +1427,21 @@
      "estimate": null,
      "stations_in_estimate": null,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-30",
+     "official": 77,
+     "estimate": 59.3,
+     "stations_in_estimate": 4,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
   },
   "Mumbai": {
-   "bulletins": 35,
-   "compared (PM prominent, estimate available)": 30,
-   "mean_difference_ours_minus_official": -6.6,
-   "mean_absolute_difference": 8.0,
+   "bulletins": 36,
+   "compared (PM prominent, estimate available)": 31,
+   "mean_difference_ours_minus_official": -6.8,
+   "mean_absolute_difference": 8.1,
    "within_20pct": 100.0,
    "rows": [
     {
@@ -1652,6 +1687,13 @@
      "official": 110,
      "estimate": null,
      "stations_in_estimate": null,
+     "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
+    },
+    {
+     "bulletin_date": "2026-11-30",
+     "official": 150,
+     "estimate": 138.1,
+     "stations_in_estimate": 20,
      "source": "CPCB daily AQI bulletin PDF (cpcb.gov.in)"
     }
    ]
