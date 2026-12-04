@@ -1,13 +1,14 @@
 {
- "derived_from": "2026-12-02T23:48:42+00:00",
- "openaq_data_end": "2026-12-01",
- "openaq_archive_end": "2026-11-29",
+ "derived_from": "2026-12-04T02:52:22+00:00",
+ "openaq_data_end": "2026-12-03",
+ "openaq_archive_end": "2026-11-30",
  "openaq_api_topup": {
   "dates": [
-   "2026-11-30",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03"
   ],
-  "location_days": 185,
+  "location_days": 279,
   "requests": 204,
   "note": "API readings are used only for location-days the archive had not published; a later refresh replaces them with archive files."
  },
@@ -53,7 +54,7 @@
   ],
   "end": "2026-11-30"
  },
- "weather_end": "2026-12-01",
+ "weather_end": "2026-12-03",
  "default_analysis_rule": "exclude hours flagged flat-line (>= 6 identical h) or isolated spike, EXCEPT supported spikes (verified Diwali night 18:00-06:00, or corroborated by another clean same-city station within +-1 h at >= 50% of the value and > 2x the city median); exclude station-days where matched-hour PM2.5 > PM10 + max(20% x PM10, 20 ug/m3) (impossible); peer-outlier station-days are flagged, not excluded",
  "spike_hours": {
   "CPCB via OpenCity | corroborated": 77,
@@ -77,9 +78,9 @@
   "precipitation_sum_mm": "mm"
  },
  "rows": {
-  "station_daily": 163919,
-  "date_quality": 4643,
-  "city_daily": 7152,
+  "station_daily": 164276,
+  "date_quality": 4655,
+  "city_daily": 7172,
   "diwali_aqi_levels": 324,
   "diwali_aqi_baselines": 72,
   "delhi_pm_diwali_support": 6,
@@ -88,23 +89,23 @@
   "stations": 204,
   "city_daily_aqi": 24242,
   "city_aqi_all": 154653,
-  "weather_daily": 3912,
-  "network_gaps": 1493
+  "weather_daily": 3924,
+  "network_gaps": 1510
  },
  "bytes": {
   "city_aqi_all.parquet": 332061,
-  "city_daily.parquet": 387104,
+  "city_daily.parquet": 388527,
   "city_daily_aqi.parquet": 252580,
   "data_status_reasons.parquet": 4023,
-  "date_quality.parquet": 13771,
+  "date_quality.parquet": 15134,
   "delhi_pm_diwali_support.parquet": 18530,
   "diwali_aqi_baselines.parquet": 10921,
   "diwali_aqi_levels.parquet": 10996,
   "diwali_pm_status.parquet": 6519,
-  "network_gaps.parquet": 14396,
-  "station_daily.parquet": 2524368,
-  "stations.parquet": 19170,
-  "weather_daily.parquet": 26804
+  "network_gaps.parquet": 14492,
+  "station_daily.parquet": 2527398,
+  "stations.parquet": 19169,
+  "weather_daily.parquet": 27704
  },
- "total_bytes": 3621243
+ "total_bytes": 3628054
 }
