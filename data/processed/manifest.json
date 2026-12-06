@@ -1,5 +1,5 @@
 {
- "built_utc": "2026-12-04T02:52:22+00:00",
+ "built_utc": "2026-12-06T09:52:02+00:00",
  "cities": [
   "Delhi",
   "Mumbai",
@@ -10,24 +10,24 @@
  ],
  "openaq_requested": [
   "2025-02-18",
-  "2026-12-03"
+  "2026-12-05"
  ],
- "openaq_data_end": "2026-12-03",
+ "openaq_data_end": "2026-12-05",
  "not_yet_published": [],
- "openaq_archive_end": "2026-11-30",
+ "openaq_archive_end": "2026-12-02",
  "openaq_api_topup": {
   "dates": [
-   "2026-12-01",
-   "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05"
   ],
-  "location_days": 279,
+  "location_days": 286,
   "requests": 204,
   "note": "API readings are used only for location-days the archive had not published; a later refresh replaces them with archive files."
  },
  "build": {
   "mode": "incremental",
-  "reprocessed_from": "2026-11-29"
+  "reprocessed_from": "2026-11-30"
  },
  "sources": {
   "openaq": "updated",
@@ -88,16 +88,16 @@
  },
  "rows": {
   "stations": 204,
-  "station_hourly": 3628064,
-  "station_daily": 164276,
-  "city_daily": 7172,
+  "station_hourly": 3635695,
+  "station_daily": 164642,
+  "city_daily": 7193,
   "city_daily_aqi": 24242,
-  "network_gaps": 1510,
-  "date_quality": 5309,
+  "network_gaps": 1544,
+  "date_quality": 5323,
   "recurring_gap_hours": 192,
   "diwali": 54,
   "data_status_reasons": 6,
-  "cleaning_log": 113604,
+  "cleaning_log": 113970,
   "opencity_blanks": 54154
  },
  "all_cities_bulletins": {
